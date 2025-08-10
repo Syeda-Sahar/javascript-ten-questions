@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Ten Questions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+        
+        .question h3 {
+            color: #2c5aa0;
+            margin-top: 0;
+        }
+        
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        
+        button:hover {
+            background-color: #45a049;
+        }
+        
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e8f5e8;
+            border-left: 4px solid #4CAF50;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Ten Questions</h1>
+        
+        <div class="question">
+            <button onclick="question1()">Question 1</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question2()">Question 2</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question3()">Question 3</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question4()">Question 4</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question5()">Question 5</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question6()">Question 6</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question7()">Question 7</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question8()">Question 8</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question9()">Question 9</button>
+        </div>
+        
+        <div class="question">
+            <button onclick="question10()">Question 10</button>
+        </div>
+    </div>
+
+    <script>
+        // Question 1: Take two numbers from the user and display their sum
+        function question1() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            alert(`The sum of ${num1} and ${num2} is ${sum}`);
+        }
+
+        // Question 2: Write a program to add three numbers entered by the user
+        function question2() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            const num3 = parseFloat(prompt("Enter the third number:"));
+            
+            if (isNaN(num1) || isNaN(num2) || isNaN(num3)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2 + num3;
+            alert(`The sum of ${num1}, ${num2}, and ${num3} is ${sum}`);
+        }
+
+        // Question 3: Ask the user for two numbers, add them, and show the result using alert()
+        function question3() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            alert(`The sum of ${num1} and ${num2} is ${sum}`);
+        }
+
+        // Question 4: Take two numbers and display their sum, difference, product, and quotient
+        function question4() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            const difference = num1 - num2;
+            const product = num1 * num2;
+            const quotient = num2 !== 0 ? num1 / num2 : "Cannot divide by zero";
+            
+            alert(`Results for ${num1} and ${num2}:\nSum: ${sum}\nDifference: ${difference}\nProduct: ${product}\nQuotient: ${quotient}`);
+        }
+
+        // Question 5: Take the user's name and two numbers, then greet the user with the message and result of addition
+        function question5() {
+            const name = prompt("Enter your name:");
+            
+            // Validate name immediately - only alphabets and spaces allowed
+            if (!name || name.trim() === "" || !/^[a-zA-Z\s]+$/.test(name.trim())) {
+                alert("Please enter a valid name using only alphabets!");
+                return;
+            }
+            
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            alert(`Hello ${name.trim()}, the sum of ${num1} and ${num2} is ${sum}`);
+        }
+
+        // Question 6: Take two numbers as input, convert them to integers, then add them and show the result in the console
+        function question6() {
+            const input1 = prompt("Enter the first number:");
+            const input2 = prompt("Enter the second number:");
+            
+            const num1 = parseInt(input1);
+            const num2 = parseInt(input2);
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                console.log("Invalid input - not numbers");
+                alert("Invalid input - check the console for details!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            console.log(`Integer conversion: ${input1} -> ${num1}, ${input2} -> ${num2}`);
+            console.log(`Sum of integers: ${num1} + ${num2} = ${sum}`);
+            
+            alert(`Result logged to console! Sum: ${sum}\n(Check browser console for detailed logs)`);
+        }
+
+        // Question 7: Take two numbers as input using prompt(), check if both are numbers, then add them. If not, show an error message
+        function question7() {
+            const input1 = prompt("Enter the first number:");
+            const input2 = prompt("Enter the second number:");
+            
+            const num1 = parseFloat(input1);
+            const num2 = parseFloat(input2);
+            
+            // Check if inputs are valid numbers
+            if (isNaN(num1) || isNaN(num2) || input1 === null || input2 === null || input1.trim() === "" || input2.trim() === "") {
+                alert("Error: Please enter valid numbers only!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            alert(`Both inputs are valid numbers. The sum of ${num1} and ${num2} is ${sum}`);
+        }
+
+        // Question 8: Create a program where the user inputs a number and the program adds 10 to it and displays the result
+        function question8() {
+            const input = prompt("Enter a number:");
+            const num = parseFloat(input);
+            
+            if (isNaN(num)) {
+                alert("Please enter a valid number!");
+                return;
+            }
+            
+            const result = num + 10;
+            alert(`${num} + 10 = ${result}`);
+        }
+
+        // Question 9: Take two numbers and display whether their sum is even or odd
+        function question9() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            const sum = num1 + num2;
+            const evenOrOdd = sum % 2 === 0 ? "even" : "odd";
+            
+            alert(`The sum of ${num1} and ${num2} is ${sum}, which is ${evenOrOdd}.`);
+        }
+
+        // Question 10: Create a simple calculator using prompt() that takes two numbers and an operator (+, -, *, /), and performs the correct operation
+        function question10() {
+            const num1 = parseFloat(prompt("Enter the first number:"));
+            const operator = prompt("Enter an operator (+, -, *, /):");
+            const num2 = parseFloat(prompt("Enter the second number:"));
+            
+            if (isNaN(num1) || isNaN(num2)) {
+                alert("Please enter valid numbers!");
+                return;
+            }
+            
+            if (!['+', '-', '*', '/'].includes(operator)) {
+                alert("Please enter a valid operator (+, -, *, /)!");
+                return;
+            }
+            
+            let result;
+            let operation;
+            
+            switch(operator) {
+                case '+':
+                    result = num1 + num2;
+                    operation = "addition";
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    operation = "subtraction";
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    operation = "multiplication";
+                    break;
+                case '/':
+                    if (num2 === 0) {
+                        alert("Error: Cannot divide by zero!");
+                        return;
+                    }
+                    result = num1 / num2;
+                    operation = "division";
+                    break;
+            }
+            
+            alert(`${operation}: ${num1} ${operator} ${num2} = ${result}`);
+        }
+    </script>
+</body>
+</html>
